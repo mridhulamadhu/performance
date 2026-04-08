@@ -1,0 +1,41 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+img{
+    width: 100%;
+
+}
+.hello{
+    list-style-type: none;
+    display: flex;
+    padding: 0px;
+    margin: 0px;
+    justify-content: space-around;
+}
+.hello li a{
+    color: white;
+    background-color: blue;
+    text-decoration: none;
+}
+#logo{
+    width: 348px;
+    height: 108px;
+    top: 25px;
+    left: 770px;
+    text-align: center;
+}
+#conf{
+    width: 1920px;
+    height: 483px;
+}
+.over{
+    position: relative;
+    max-width: 721px;
+    min-height: 57px;
+    top: 364px;
+    left: 601px;
+
+}
